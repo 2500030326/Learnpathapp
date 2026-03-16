@@ -1,0 +1,5 @@
+FileName,LinesOfCode,CommentLines,FunctionCount,CyclomaticComplexity
+Main.java,120,30,6,18
+MathUtil.java,80,10,4,22
+User.java,60,18,3,10
+UserService.java,150,20,8,35

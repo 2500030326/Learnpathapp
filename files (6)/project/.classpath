@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+  <!-- Source folder -->
+  <classpathentry kind="src" path="src"/>
+  <!-- Use default installed JRE -->
+  <classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+  <!-- Eclipse output folder -->
+  <classpathentry kind="output" path="bin"/>
+</classpath>

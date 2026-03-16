@@ -1,0 +1,8 @@
+# Java build outputs
+/out/
+/bin/
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
